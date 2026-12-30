@@ -6,21 +6,27 @@
 
 ## 실제 실행 화면
 
-![원본 후보 노트북의 탐지·통계 실제 출력 (영상 원본 전체 모자이크)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/9ae4850233c22398e36069fc92dcaa5d850b7b59/projects/vision/docs/demo/runtime-20261230/detection.gif)
+![원본 후보 노트북의 탐지·통계 실제 출력 (영상 원본 전체 모자이크)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/runtime-20261230/detection.gif)
 
-[실제 MP4 발췌 (약 14초)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/9ae4850233c22398e36069fc92dcaa5d850b7b59/projects/vision/docs/demo/runtime-20261230/detection.mp4) · 영상 전체를 모자이크했으며 탐지 라벨과 통계는 실제 코드 출력입니다.
+[실제 MP4 발췌 (약 14초)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/runtime-20261230/detection.mp4) · 영상 전체를 모자이크했으며 탐지 라벨과 통계는 실제 코드 출력입니다.
 
 2026.12.30 OpenCV 4.10 CPU에서 보존 영상 전체 1,193프레임(23.86초)을 재실행했습니다. 입력 경로와 GUI 캡처 방식만 조정했고, CPU 처리 시간은 약 398초로 실시간 성능을 의미하지 않습니다. 아래 두 이미지는 같은 날 초기 5프레임 검증 중의 실제 기록입니다.
 
-![클라우드 재실행 YOLOv4 탐지 출력 (인물 식별 영역 가림)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/9ae4850233c22398e36069fc92dcaa5d850b7b59/projects/vision/docs/demo/cover.jpg)
+![클라우드 재실행 YOLOv4 탐지 출력 (인물 식별 영역 가림)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/cover.jpg)
 
-![같은 프레임의 실제 통계창](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/9ae4850233c22398e36069fc92dcaa5d850b7b59/projects/vision/docs/demo/statistics.png)
+![같은 프레임의 실제 통계창](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/statistics.png)
 
 2026-12-30 보존된 MP4 영상으로 OpenCV 4.10 CPU 환경에서 원본 후보의 연속 5개 프레임을 다시 실행해 실제 탐지 및 통계창 출력을 확인했습니다. 원본 알고리즘은 수정하지 않고 경로와 화면 출력 캡처만 환경에 맞췄습니다. 5번째 프레임의 통계창에 현재 객체 기록 10개가 표시됐으며 고유 방문자 집계 정확도를 의미하지는 않습니다.
 
 ## 기술 스택
 
 Python · Jupyter Notebook · OpenCV DNN · YOLOv4 · NumPy · Pillow
+
+## 구현 구조
+
+![영상 처리 순서](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/portfolio/diagrams/pipeline.png)
+
+입력 → YOLOv4 person 클래스 → NMS → IoU 매칭 → 기록 유지 및 시간 계산 → Pillow 한글 통계창. 탐지 모델은 사전학습 모델을 사용했으며 사람이 등장하는 프레임에서 ID 및 최초 시작 시간을 코드로 연결했습니다.
 
 ## 주요 기능
 
@@ -45,11 +51,17 @@ C++ 실험은 Python 졸업작품의 최종 구현과 별개입니다. 원본 �
 
 원본 노트북은 Windows의 고정 경로를 사용합니다. Python 환경, 공식 사전학습 모델, 사용 권한이 있는 영상 파일을 준비한 뒤 실행할 수 있습니다. 배포용 ZIP은 실행 준비 자료를 제공하며, 다운로드만으로 바로 실행되는 설치형 프로그램은 아닙니다.
 
+## 실제 검증 수치
+
+![전체 저장 영상 실행 검증](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/portfolio/diagrams/verification.png)
+
+전체 프레임 중 677개에서 보관 객체 기록 수와 표시 상자 수가 달랐습니다. 이 결과는 정확한 고유 방문자 집계가 아님을 보여 줍니다.
+
 ## 검증 범위 및 한계
 
 논문과 원본 노트북 후보의 구현 내용을 대조했고, 이전 3·5프레임 및 2026.12.30 보존 영상 전체 1,193프레임 재실행 기록이 있습니다. 현재 객체 기록 수에는 잠시 사라진 객체가 포함될 수 있으며 기존 시간 계산은 실제 영상 속 체류시간과 일치하지 않을 수 있습니다. 전시 당일의 정확한 파일 버전, 새 PC의 실행 환경, 실제 웹캠 및 장시간 추적 정확도는 별도로 검증하지 않았습니다. 원본의 통계 집계 방식은 수정하지 않았고, 정확한 고유 방문객 누적 수와 체류시간 성능은 정량 검증하지 않았습니다.
 
-[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@9ae4850233c22398e36069fc92dcaa5d850b7b59/projects/vision/docs/portfolio/portfolio.pdf)
+[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/portfolio/portfolio.pdf)
 
 ## 외부 자료
 
