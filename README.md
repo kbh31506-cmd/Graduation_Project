@@ -1,2 +1,42 @@
-# Graduation_Project
-2024 졸업작품 · YOLOv4와 OpenCV를 활용한 매장 방문자 집계 및 체류시간 표시
+# 매장 방문자 수 집계 | 2024 졸업작품
+
+**실시간 웹카메라 영상을 활용한 매장 방문자 수 집계 및 출력 시스템**
+
+영상에서 사람을 탐지하고 화면에 현재 인원수와 체류시간을 표시하는 프로젝트입니다. YOLOv4의 탐지 결과를 바탕으로 연속된 프레임의 경계 상자를 비교하고, 통계 정보를 별도 창에 표시하는 방식으로 구현했습니다.
+
+## 기술 스택
+
+Python · Jupyter Notebook · OpenCV DNN · YOLOv4 · NumPy · Pillow
+
+## 주요 기능
+
+- YOLOv4의 사전학습 모델에서 사람 클래스 탐지
+- NMS로 겹치는 탐지 상자 제거
+- 이전 프레임과 현재 프레임의 IoU를 비교해 객체 ID 유지
+- 탐지 인원수, 평균 인원수 및 체류시간을 한글 통계창으로 표시
+
+## 소스코드
+
+| 경로 | 설명 |
+| --- | --- |
+| [notebooks/Untitled43.ipynb](notebooks/Untitled43.ipynb) | 2024년 11월 14일 저장된 최종 구현 후보 |
+| [notebooks/](notebooks/) | 통계 기능과 영상 처리 관련 원본 개발 버전 6개 |
+| [experiments/cpp/](experiments/cpp/) | 2024년 C++ 전신·얼굴 탐지 초기 실험 2개 |
+
+C++ 실험은 Python 졸업작품의 최종 구현과 별개입니다. 원본 소스 내용은 수정하지 않았으며, 공개용 파일 구성만 분리했습니다.
+
+## 실행 방법
+
+[실행 준비 안내](docs/RUN_GUIDE.md) · [실행 준비 패키지](https://github.com/kbh31506-cmd/Graduation_Project/releases)
+
+원본 노트북은 Windows의 고정 경로를 사용합니다. Python 환경, 공식 사전학습 모델, 사용 권한이 있는 영상 파일을 준비한 뒤 실행할 수 있습니다. 배포용 ZIP은 실행 준비 자료를 제공하며, 다운로드만으로 바로 실행되는 설치형 프로그램은 아닙니다.
+
+## 검증 범위 및 한계
+
+논문과 원본 노트북의 구현 내용을 대조했고, 2026년 기존 영상의 3개 프레임에서 탐지 화면과 통계창 생성이 확인되었습니다. 전시 당일의 정확한 파일 버전, 새 PC의 실행 환경, 실제 웹캠 및 장시간 추적 정확도는 별도로 검증하지 않았습니다. 원본의 통계 집계 방식은 수정하지 않았고, 정확한 고유 방문객 누적 수와 체류시간 성능은 정량 검증하지 않았습니다.
+
+[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/vision/docs/portfolio/portfolio.pdf)
+
+## 외부 자료
+
+YOLOv4 모델은 [Darknet 공식 배포처](https://github.com/AlexeyAB/darknet/releases)에서 다운로드할 수 있습니다. OpenCV와 Pillow는 Python 패키지로 설치하며, Orbit 글꼴은 [공식 프로젝트](https://github.com/JAMO-TYPEFACE/Orbit)에서 제공됩니다. 논문 원본, 개인 영상, SDK 및 대형 바이너리는 소스 저장소에 포함하지 않았습니다. 별도 실행 준비 패키지를 Releases에 제공합니다.
