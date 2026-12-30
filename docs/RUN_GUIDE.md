@@ -9,7 +9,7 @@ Python 3.8 환경은 당시 개발 기록에 남아 있습니다. 실제 이용 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-python -m pip install opencv-python numpy pillow notebook
+python -m pip install opencv-python==4.10.0.84 numpy pillow notebook
 python -m notebook
 ```
 
@@ -39,4 +39,4 @@ Jupyter Notebook에서 `notebooks/Untitled43.ipynb`를 열고 첫 번째 코드 
 
 ## 4. 참고
 
-Python 패키지와 사용 권한이 있는 영상은 별도로 준비해야 합니다. 모델은 Darknet 공식 사전학습 가중치이며, 공식 다운로드 링크도 제공합니다. 2026년 재확인은 원래 영상의 3프레임 가동 확인에 한정됐으며 새 PC에서 실행 성공을 보장하지 않습니다.
+Python 패키지와 사용 권한이 있는 영상은 별도로 준비해야 합니다. 모델은 Darknet 공식 사전학습 가중치이며, 공식 다운로드 링크도 제공합니다. 2026.12.30 Python 3.12 및 OpenCV 4.10.0.84 headless 환경에서 공식 모델과 보존 영상 1,193프레임의 추론·통계 출력을 확인했습니다. 위 Windows GUI용 OpenCV 버전은 같은 Darknet DNN 호환 버전으로 제시하지만 새 Windows PC의 실행과 실제 웹캠을 확인한 것은 아닙니다.
