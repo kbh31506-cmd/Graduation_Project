@@ -25,7 +25,7 @@ python -m notebook
 | 영상 | `C:\yolo\dong.mp4` |
 | Orbit 한글 글꼴 | `C:\Orbit\Orbit-Regular.ttf` |
 
-- ZIP에서 제공한 모델 설정과 클래스 이름을 해당 폴더에 복사합니다.
+- ZIP에서 제공한 모델 설정, 가중치 및 클래스 이름을 해당 폴더에 복사합니다.
 - ZIP에 포함된 `yolov4.weights`가 있으면 복사하고, 없다면 [공식 yolov4.weights](https://github.com/AlexeyAB/darknet/releases/download/darknet_yolo_v3_optimal/yolov4.weights)를 내려받습니다. 약 246 MiB입니다.
 - 사용·공개 권한이 있는 본인의 영상(MP4)을 `dong.mp4` 이름으로 준비합니다. 개인 영상은 패키지에 포함하지 않습니다.
 - ZIP의 `font/Orbit-Regular.ttf`를 복사합니다. 글꼴은 [Orbit 공식 프로젝트](https://github.com/JAMO-TYPEFACE/Orbit)의 SIL OFL 1.1 라이선스 글꼴입니다.
@@ -39,4 +39,4 @@ Jupyter Notebook에서 `notebooks/Untitled43.ipynb`를 열고 첫 번째 코드 
 
 ## 4. 참고
 
-Python 패키지 및 정확한 가중치·영상은 별도로 준비해야 합니다. 모델은 Darknet 공식 사전학습 가중치이며, 공식 다운로드 링크도 제공합니다. 2026년 재확인은 원래 영상의 3프레임 가동 확인에 한정됐으며 새 PC에서 실행 성공을 보장하지 않습니다.
+Python 패키지와 사용 권한이 있는 영상은 별도로 준비해야 합니다. 모델은 Darknet 공식 사전학습 가중치이며, 공식 다운로드 링크도 제공합니다. 2026년 재확인은 원래 영상의 3프레임 가동 확인에 한정됐으며 새 PC에서 실행 성공을 보장하지 않습니다.
