@@ -4,6 +4,14 @@
 
 영상에서 사람을 탐지하고 화면에 현재 인원수와 체류시간을 표시하는 프로젝트입니다. YOLOv4의 탐지 결과를 바탕으로 연속된 프레임의 경계 상자를 비교하고, 통계 정보를 별도 창에 표시하는 방식으로 구현했습니다.
 
+## 실제 실행 화면
+
+![클라우드 재실행 YOLOv4 탐지 출력 (인물 식별 영역 가림)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/1da7837512e5621ed9974ddb5a3afd05403f1d96/projects/vision/docs/demo/cover.jpg)
+
+![같은 프레임의 실제 통계창](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/1da7837512e5621ed9974ddb5a3afd05403f1d96/projects/vision/docs/demo/statistics.png)
+
+2026-12-30 보존된 MP4 영상으로 OpenCV 4.10 CPU 환경에서 원본 후보의 연속 5개 프레임을 다시 실행해 실제 탐지 및 통계창 출력을 확인했습니다. 원본 알고리즘은 수정하지 않고 경로와 화면 출력 캡처만 환경에 맞췄습니다. 5번째 프레임의 통계창에 현재 객체 기록 10개가 표시됐으며 고유 방문자 집계 정확도를 의미하지는 않습니다.
+
 ## 기술 스택
 
 Python · Jupyter Notebook · OpenCV DNN · YOLOv4 · NumPy · Pillow
@@ -33,9 +41,9 @@ C++ 실험은 Python 졸업작품의 최종 구현과 별개입니다. 원본 �
 
 ## 검증 범위 및 한계
 
-논문과 원본 노트북의 구현 내용을 대조했고, 2026년 기존 영상의 3개 프레임에서 탐지 화면과 통계창 생성이 확인되었습니다. 전시 당일의 정확한 파일 버전, 새 PC의 실행 환경, 실제 웹캠 및 장시간 추적 정확도는 별도로 검증하지 않았습니다. 원본의 통계 집계 방식은 수정하지 않았고, 정확한 고유 방문객 누적 수와 체류시간 성능은 정량 검증하지 않았습니다.
+논문과 원본 노트북의 구현 내용을 대조했고, 이전 영상 3개 프레임의 확인 기록과 2026년 12월 30일의 클라우드 5프레임 재실행 기록이 있습니다. 전시 당일의 정확한 파일 버전, 새 PC의 실행 환경, 실제 웹캠 및 장시간 추적 정확도는 별도로 검증하지 않았습니다. 원본의 통계 집계 방식은 수정하지 않았고, 정확한 고유 방문객 누적 수와 체류시간 성능은 정량 검증하지 않았습니다.
 
-[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/vision/docs/portfolio/portfolio.pdf)
+[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@1da7837512e5621ed9974ddb5a3afd05403f1d96/projects/vision/docs/portfolio/portfolio.pdf)
 
 ## 외부 자료
 
