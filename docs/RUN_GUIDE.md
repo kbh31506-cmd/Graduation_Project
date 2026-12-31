@@ -54,8 +54,8 @@ Python 패키지와 사용 권한이 있는 영상은 별도로 준비해야 합
 | 통계 | 별도 통계 창에 인원 기록 및 시간 표시가 나타나는지 확인 |
 | 종료 | q로 창을 종료하고 카메라·영상 리소스를 정리하는지 확인 |
 
-![보존 영상의 실제 검출 및 통계 출력 · 인물 식별정보 모자이크](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/runtime-20261230/frame-0500.jpg)
+![보존 영상의 실제 검출 및 통계 출력](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/demo/runtime-20261230/frame-0500.jpg)
 
 이 화면은 2026.12.30 클라우드에서 보존 영상을 실제로 처리한 결과이며, Windows GUI의 새 실행 결과는 아닙니다. 입력 23.86초의 1,193프레임을 CPU에서 모두 처리했습니다. 실시간 성능, 고유 방문자 수 및 체류시간 정확도를 판정하는 기준으로는 사용할 수 없습니다.
 
-[실제 GIF 및 MP4와 검증 범위](https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md) · [기술 사례집 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/portfolio/portfolio.pdf)
+[실제 GIF 및 MP4와 검증 범위](https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md) · [기술 사례집 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/portfolio/portfolio.pdf)
