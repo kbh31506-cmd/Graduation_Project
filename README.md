@@ -61,7 +61,7 @@ C++ 실험은 Python 졸업작품의 최종 구현과 별개입니다. 원본 �
 
 논문과 원본 노트북 후보의 구현 내용을 대조했고, 이전 3·5프레임 및 2026.12.30 보존 영상 전체 1,193프레임 재실행 기록이 있습니다. 현재 객체 기록 수에는 잠시 사라진 객체가 포함될 수 있으며 기존 시간 계산은 실제 영상 속 체류시간과 일치하지 않을 수 있습니다. 전시 당일의 정확한 파일 버전, 새 PC의 실행 환경, 실제 웹캠 및 장시간 추적 정확도는 별도로 검증하지 않았습니다. 원본의 통계 집계 방식은 수정하지 않았고, 정확한 고유 방문객 누적 수와 체류시간 성능은 정량 검증하지 않았습니다.
 
-[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/portfolio/portfolio.pdf)
+[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@8ffd512eb58298bcceb80fff3e8642c4b8bf60ad/projects/vision/docs/portfolio/portfolio.pdf)
 
 ## 외부 자료
 
