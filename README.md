@@ -6,15 +6,15 @@
 
 ## 실제 실행 화면
 
-![원본 후보 노트북의 탐지·통계 실제 출력 (영상 원본 전체 모자이크)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/runtime-20261230/detection.gif)
+![원본 후보 노트북의 탐지·통계 실제 출력](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/demo/runtime-20261230/detection.gif)
 
-[실제 MP4 발췌 (약 14초)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/runtime-20261230/detection.mp4) · 영상 전체를 모자이크했으며 탐지 라벨과 통계는 실제 코드 출력입니다.
+[실제 MP4 발췌 (약 14초)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/demo/runtime-20261230/detection.mp4) · 2026.12.31 같은 무료 사용 영상(사용자 확인)과 원본 코드로 재실행했으며 탐지 라벨과 통계는 실제 출력입니다.
 
 2026.12.30 OpenCV 4.10 CPU에서 보존 영상 전체 1,193프레임(23.86초)을 재실행했습니다. 입력 경로와 GUI 캡처 방식만 조정했고, CPU 처리 시간은 약 398초로 실시간 성능을 의미하지 않습니다. 아래 두 이미지는 같은 날 초기 5프레임 검증 중의 실제 기록입니다.
 
-![클라우드 재실행 YOLOv4 탐지 출력 (인물 식별 영역 가림)](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/cover.jpg)
+![12/30 전체 재실행의 5번째 프레임 실제 YOLOv4 탐지 출력](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/demo/cover.jpg)
 
-![같은 프레임의 실제 통계창](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/7d11a00fc3e6930d40e0ed524532b1f9eeb68fb4/projects/vision/docs/demo/statistics.png)
+![같은 프레임의 실제 통계창](https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/demo/statistics.png)
 
 2026-12-30 보존된 MP4 영상으로 OpenCV 4.10 CPU 환경에서 원본 후보의 연속 5개 프레임을 다시 실행해 실제 탐지 및 통계창 출력을 확인했습니다. 원본 알고리즘은 수정하지 않고 경로와 화면 출력 캡처만 환경에 맞췄습니다. 5번째 프레임의 통계창에 현재 객체 기록 10개가 표시됐으며 고유 방문자 집계 정확도를 의미하지는 않습니다.
 
@@ -61,7 +61,7 @@ C++ 실험은 Python 졸업작품의 최종 구현과 별개입니다. 원본 �
 
 논문과 원본 노트북 후보의 구현 내용을 대조했고, 이전 3·5프레임 및 2026.12.30 보존 영상 전체 1,193프레임 재실행 기록이 있습니다. 현재 객체 기록 수에는 잠시 사라진 객체가 포함될 수 있으며 기존 시간 계산은 실제 영상 속 체류시간과 일치하지 않을 수 있습니다. 전시 당일의 정확한 파일 버전, 새 PC의 실행 환경, 실제 웹캠 및 장시간 추적 정확도는 별도로 검증하지 않았습니다. 원본의 통계 집계 방식은 수정하지 않았고, 정확한 고유 방문객 누적 수와 체류시간 성능은 정량 검증하지 않았습니다.
 
-[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@8ffd512eb58298bcceb80fff3e8642c4b8bf60ad/projects/vision/docs/portfolio/portfolio.pdf)
+[포트폴리오 PDF](https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/portfolio/portfolio.pdf)
 
 ## 외부 자료
 
